@@ -83,7 +83,7 @@
                 "open_issues": 2,
                 "owner": "getify",
                 "repo": "You-Dont-Know-JS",
-                "stars": 184857,
+                "stars": 184849,
                 "topics": [
                   "async",
                   "book",
@@ -125,7 +125,7 @@
                 "open_issues": 1,
                 "owner": "Chalarangelo",
                 "repo": "30-seconds-of-code",
-                "stars": 129616,
+                "stars": 129619,
                 "topics": [
                   "astro",
                   "awesome-list",
@@ -191,7 +191,7 @@
                 "open_issues": 170,
                 "owner": "airbnb",
                 "repo": "javascript",
-                "stars": 148017,
+                "stars": 148016,
                 "topics": [
                   "arrow-functions",
                   "es2015",
@@ -237,10 +237,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-24T21:26:45Z",
-                "open_issues": 187,
+                "open_issues": 189,
                 "owner": "remix-run",
                 "repo": "react-router",
-                "stars": 56651,
+                "stars": 56653,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:25:22.740Z"
@@ -394,7 +394,7 @@
                 "open_issues": 2406,
                 "owner": "react",
                 "repo": "create-react-app",
-                "stars": 103218,
+                "stars": 103222,
                 "topics": [
                   "build-tools",
                   "react",
@@ -464,7 +464,7 @@
                 "open_issues": 1068,
                 "owner": "vuejs",
                 "repo": "vue-cli",
-                "stars": 29485,
+                "stars": 29484,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:25:22.740Z"
@@ -506,7 +506,7 @@
                 "open_issues": 75,
                 "owner": "teambit",
                 "repo": "bit",
-                "stars": 18508,
+                "stars": 18509,
                 "topics": [
                   "ai",
                   "collaboration",
@@ -562,7 +562,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T11:28:13.931Z",
+    "last_updated": "2026-11-26T11:05:18.858Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for Frontend  development",
