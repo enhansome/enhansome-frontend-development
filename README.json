@@ -49,7 +49,7 @@
                 "open_issues": 23,
                 "owner": "airbnb",
                 "repo": "css",
-                "stars": 6961,
+                "stars": 6960,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:25:22.740Z"
@@ -83,7 +83,7 @@
                 "open_issues": 2,
                 "owner": "getify",
                 "repo": "You-Dont-Know-JS",
-                "stars": 184849,
+                "stars": 184842,
                 "topics": [
                   "async",
                   "book",
@@ -125,7 +125,7 @@
                 "open_issues": 1,
                 "owner": "Chalarangelo",
                 "repo": "30-seconds-of-code",
-                "stars": 129619,
+                "stars": 129622,
                 "topics": [
                   "astro",
                   "awesome-list",
@@ -160,7 +160,7 @@
                 "open_issues": 10,
                 "owner": "mbeaudru",
                 "repo": "modern-js-cheatsheet",
-                "stars": 25564,
+                "stars": 25565,
                 "topics": [
                   "es6",
                   "javascript"
@@ -191,7 +191,7 @@
                 "open_issues": 170,
                 "owner": "airbnb",
                 "repo": "javascript",
-                "stars": 148016,
+                "stars": 148014,
                 "topics": [
                   "arrow-functions",
                   "es2015",
@@ -237,10 +237,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-24T21:26:45Z",
-                "open_issues": 189,
+                "open_issues": 194,
                 "owner": "remix-run",
                 "repo": "react-router",
-                "stars": 56653,
+                "stars": 56655,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:25:22.740Z"
@@ -268,7 +268,7 @@
                 "open_issues": 17,
                 "owner": "reduxjs",
                 "repo": "redux",
-                "stars": 61425,
+                "stars": 61423,
                 "topics": [
                   "redux"
                 ]
@@ -319,7 +319,7 @@
                 "open_issues": 7,
                 "owner": "creativetimofficial",
                 "repo": "material-kit-react",
-                "stars": 1209,
+                "stars": 1208,
                 "topics": [
                   "material-dashboard",
                   "material-ui",
@@ -351,7 +351,7 @@
                 "open_issues": 282,
                 "owner": "enzymejs",
                 "repo": "enzyme",
-                "stars": 19800,
+                "stars": 19801,
                 "topics": [
                   "assertion-library",
                   "assertions",
@@ -394,7 +394,7 @@
                 "open_issues": 2406,
                 "owner": "react",
                 "repo": "create-react-app",
-                "stars": 103222,
+                "stars": 103223,
                 "topics": [
                   "build-tools",
                   "react",
@@ -419,7 +419,7 @@
                 "open_issues": 141,
                 "owner": "react-boilerplate",
                 "repo": "react-boilerplate",
-                "stars": 29434,
+                "stars": 29431,
                 "topics": [
                   "i18n",
                   "immer",
@@ -461,10 +461,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2025-08-21T10:56:30Z",
-                "open_issues": 1068,
+                "open_issues": 1067,
                 "owner": "vuejs",
                 "repo": "vue-cli",
-                "stars": 29484,
+                "stars": 29482,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:25:22.740Z"
@@ -506,7 +506,7 @@
                 "open_issues": 75,
                 "owner": "teambit",
                 "repo": "bit",
-                "stars": 18509,
+                "stars": 18507,
                 "topics": [
                   "ai",
                   "collaboration",
@@ -562,7 +562,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T11:05:18.858Z",
+    "last_updated": "2026-11-27T11:00:17.432Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for Frontend  development",
