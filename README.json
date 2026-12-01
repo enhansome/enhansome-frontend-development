@@ -83,7 +83,7 @@
                 "open_issues": 2,
                 "owner": "getify",
                 "repo": "You-Dont-Know-JS",
-                "stars": 184853,
+                "stars": 184854,
                 "topics": [
                   "async",
                   "book",
@@ -125,7 +125,7 @@
                 "open_issues": 1,
                 "owner": "Chalarangelo",
                 "repo": "30-seconds-of-code",
-                "stars": 129642,
+                "stars": 129651,
                 "topics": [
                   "astro",
                   "awesome-list",
@@ -160,7 +160,7 @@
                 "open_issues": 10,
                 "owner": "mbeaudru",
                 "repo": "modern-js-cheatsheet",
-                "stars": 25565,
+                "stars": 25564,
                 "topics": [
                   "es6",
                   "javascript"
@@ -191,7 +191,7 @@
                 "open_issues": 170,
                 "owner": "airbnb",
                 "repo": "javascript",
-                "stars": 148024,
+                "stars": 148019,
                 "topics": [
                   "arrow-functions",
                   "es2015",
@@ -236,11 +236,11 @@
                 "id": 19872456,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T15:26:59Z",
+                "last_commit": "2026-12-01T18:11:33Z",
                 "open_issues": 194,
                 "owner": "remix-run",
                 "repo": "react-router",
-                "stars": 56655,
+                "stars": 56659,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:25:22.740Z"
@@ -265,10 +265,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-24T01:27:39Z",
-                "open_issues": 17,
+                "open_issues": 19,
                 "owner": "reduxjs",
                 "repo": "redux",
-                "stars": 61428,
+                "stars": 61430,
                 "topics": [
                   "redux"
                 ]
@@ -291,7 +291,7 @@
                 "open_issues": 320,
                 "owner": "facebookexperimental",
                 "repo": "Recoil",
-                "stars": 19393,
+                "stars": 19392,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:25:22.740Z"
@@ -351,7 +351,7 @@
                 "open_issues": 282,
                 "owner": "enzymejs",
                 "repo": "enzyme",
-                "stars": 19797,
+                "stars": 19799,
                 "topics": [
                   "assertion-library",
                   "assertions",
@@ -394,7 +394,7 @@
                 "open_issues": 2406,
                 "owner": "react",
                 "repo": "create-react-app",
-                "stars": 103214,
+                "stars": 103212,
                 "topics": [
                   "build-tools",
                   "react",
@@ -419,7 +419,7 @@
                 "open_issues": 142,
                 "owner": "react-boilerplate",
                 "repo": "react-boilerplate",
-                "stars": 29429,
+                "stars": 29430,
                 "topics": [
                   "i18n",
                   "immer",
@@ -464,7 +464,7 @@
                 "open_issues": 1067,
                 "owner": "vuejs",
                 "repo": "vue-cli",
-                "stars": 29482,
+                "stars": 29481,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:25:22.740Z"
@@ -502,11 +502,11 @@
                 "id": 79723839,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-24T11:29:28Z",
-                "open_issues": 75,
+                "last_commit": "2026-12-01T17:43:03Z",
+                "open_issues": 76,
                 "owner": "teambit",
                 "repo": "bit",
-                "stars": 18506,
+                "stars": 18508,
                 "topics": [
                   "ai",
                   "collaboration",
@@ -562,7 +562,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T11:53:27.508Z",
+    "last_updated": "2026-12-01T19:33:43.900Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for Frontend  development",
@@ -574,7 +574,7 @@
       "open_issues": 19,
       "owner": "codingknite",
       "repo": "frontend-development",
-      "stars": 2343,
+      "stars": 2344,
       "topics": [
         "awesome-list",
         "awesome-lists",
