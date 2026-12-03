@@ -83,7 +83,7 @@
                 "open_issues": 2,
                 "owner": "getify",
                 "repo": "You-Dont-Know-JS",
-                "stars": 184854,
+                "stars": 184849,
                 "topics": [
                   "async",
                   "book",
@@ -125,7 +125,7 @@
                 "open_issues": 1,
                 "owner": "Chalarangelo",
                 "repo": "30-seconds-of-code",
-                "stars": 129651,
+                "stars": 129657,
                 "topics": [
                   "astro",
                   "awesome-list",
@@ -160,7 +160,7 @@
                 "open_issues": 10,
                 "owner": "mbeaudru",
                 "repo": "modern-js-cheatsheet",
-                "stars": 25564,
+                "stars": 25565,
                 "topics": [
                   "es6",
                   "javascript"
@@ -191,7 +191,7 @@
                 "open_issues": 170,
                 "owner": "airbnb",
                 "repo": "javascript",
-                "stars": 148019,
+                "stars": 148015,
                 "topics": [
                   "arrow-functions",
                   "es2015",
@@ -240,7 +240,7 @@
                 "open_issues": 194,
                 "owner": "remix-run",
                 "repo": "react-router",
-                "stars": 56659,
+                "stars": 56661,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:25:22.740Z"
@@ -291,7 +291,7 @@
                 "open_issues": 320,
                 "owner": "facebookexperimental",
                 "repo": "Recoil",
-                "stars": 19392,
+                "stars": 19391,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:25:22.740Z"
@@ -394,7 +394,7 @@
                 "open_issues": 2406,
                 "owner": "react",
                 "repo": "create-react-app",
-                "stars": 103212,
+                "stars": 103206,
                 "topics": [
                   "build-tools",
                   "react",
@@ -419,7 +419,7 @@
                 "open_issues": 142,
                 "owner": "react-boilerplate",
                 "repo": "react-boilerplate",
-                "stars": 29430,
+                "stars": 29432,
                 "topics": [
                   "i18n",
                   "immer",
@@ -464,7 +464,7 @@
                 "open_issues": 1067,
                 "owner": "vuejs",
                 "repo": "vue-cli",
-                "stars": 29481,
+                "stars": 29479,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:25:22.740Z"
@@ -482,10 +482,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2024-09-11T14:49:24Z",
-                "open_issues": 507,
+                "open_issues": 506,
                 "owner": "vuejs",
                 "repo": "devtools-v6",
-                "stars": 24646,
+                "stars": 24645,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:25:22.740Z"
@@ -502,11 +502,11 @@
                 "id": 79723839,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T17:43:03Z",
+                "last_commit": "2026-12-02T15:04:03Z",
                 "open_issues": 76,
                 "owner": "teambit",
                 "repo": "bit",
-                "stars": 18508,
+                "stars": 18509,
                 "topics": [
                   "ai",
                   "collaboration",
@@ -562,7 +562,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:33:43.900Z",
+    "last_updated": "2026-12-03T00:42:21.407Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for Frontend  development",
